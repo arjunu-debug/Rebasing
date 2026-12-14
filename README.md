@@ -9,3 +9,6 @@ python app.py
 ```
 
 The demo history is local only; it has no configured remote.
+
+Tasks are stored in the `TASKS` list in `app.py`. The `list_tasks` function
+formats them for display.

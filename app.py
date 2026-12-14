@@ -1,0 +1,15 @@
+TASKS = ["Review the demo", "Try a local rebase"]
+
+TASK_LABEL = "Task"
+
+
+def format_task(task):
+    return f"{TASK_LABEL}: {task}"
+
+
+def list_tasks(tasks):
+    return "\n".join(format_task(task) for task in tasks)
+
+
+if __name__ == "__main__":
+    print(list_tasks(TASKS))

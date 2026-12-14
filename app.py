@@ -11,5 +11,10 @@ def list_tasks(tasks):
     return "\n".join(format_task(task) for task in tasks)
 
 
+def search_tasks(tasks, query):
+    needle = query.casefold()
+    return [task for task in tasks if needle in task.casefold()]
+
+
 if __name__ == "__main__":
     print(list_tasks(TASKS))

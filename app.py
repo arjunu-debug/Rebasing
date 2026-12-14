@@ -12,7 +12,9 @@ def list_tasks(tasks):
 
 
 def search_tasks(tasks, query):
-    needle = query.casefold()
+    needle = query.strip().casefold()
+    if not needle:
+        return []
     return [task for task in tasks if needle in task.casefold()]
 
 

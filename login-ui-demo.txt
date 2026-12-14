@@ -1,2 +1,3 @@
 Login screen draft
 Add email and password fields
+Show a validation message for missing input

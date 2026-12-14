@@ -1,6 +1,6 @@
 TASKS = ["Review the demo", "Try a local rebase"]
 
-TASK_LABEL = "Search result"
+TASK_LABEL = "Main task"
 
 
 def format_task(task):
@@ -11,11 +11,8 @@ def list_tasks(tasks):
     return "\n".join(format_task(task) for task in tasks)
 
 
-def search_tasks(tasks, query):
-    needle = query.strip().casefold()
-    if not needle:
-        return []
-    return [task for task in tasks if needle in task.casefold()]
+def task_count(tasks):
+    return len(tasks)
 
 
 if __name__ == "__main__":

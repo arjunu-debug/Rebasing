@@ -1,1 +1,2 @@
 Login screen draft
+Add email and password fields

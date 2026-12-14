@@ -1,1 +1,2 @@
 Search page draft
+Add a text field for the search query

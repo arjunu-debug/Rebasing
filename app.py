@@ -1,6 +1,6 @@
 TASKS = ["Review the demo", "Try a local rebase"]
 
-TASK_LABEL = "Task"
+TASK_LABEL = "Main task"
 
 
 def format_task(task):
